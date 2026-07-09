@@ -15,10 +15,10 @@
 <img src="https://skillicons.dev/icons?i=java,javascript,typescript&theme=dark&perline=5" />
 
 ### 🌐 Frontend
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,redux&theme=dark&perline=5" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,next&theme=dark&perline=5" />
 
 ### 🔧 Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark&perline=5" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase&theme=dark&perline=5" />
 
 ### 🛠️ Tools & Platforms
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux&theme=dark&perline=5" />
